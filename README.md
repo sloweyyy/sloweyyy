@@ -20,11 +20,11 @@ Software Engineer / DevOps Engineer with a strong focus on building scalable and
 
 ```text
 🐱‍💻 Projects: 
-second-brain             84 hrs 51 mins      ███████████████████████░░   91.37 % 
-order-desk               2 hrs 15 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   02.43 % 
-create-a-scheduled-task-c1 hr 25 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.53 % 
-lorem-ipsum              57 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.03 % 
-order-desk-okta-signin   44 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.80 % 
+second-brain             61 hrs 6 mins       ██████████████████████░░░   88.71 % 
+order-desk               2 hrs 15 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.28 % 
+create-a-scheduled-task-c1 hr 17 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.87 % 
+lorem-ipsum              57 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.39 % 
+order-desk-okta-signin   44 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.08 % 
 ```
 
 
