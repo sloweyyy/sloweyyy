@@ -14,17 +14,17 @@ Software Engineer / DevOps Engineer with a strong focus on building scalable and
 </br>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C981%20hrs%2046%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C996%20hrs%2059%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
 ```text
 🐱‍💻 Projects: 
-second-brain             37 hrs 55 mins      █████████████████████░░░░   84.51 % 
-order-desk               2 hrs 8 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.78 % 
-lorem-ipsum              57 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.14 % 
-order-desk-okta-signin   44 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.66 % 
-order-desk-sandbox-demo-a36 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.35 % 
+second-brain             39 hrs 46 mins      ██████████████████████░░░   89.06 % 
+lorem-ipsum              1 hr 7 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   02.52 % 
+order-desk               1 hr 7 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   02.50 % 
+order-desk-okta-signin   44 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.67 % 
+create-a-scheduled-task-c33 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.24 % 
 ```
 
 
