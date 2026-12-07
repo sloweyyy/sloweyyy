@@ -14,7 +14,18 @@ Software Engineer / DevOps Engineer with a strong focus on building scalable and
 </br>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-4%2C025%20hrs%2025%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-4%2C035%20hrs%2041%20mins-blue?style=flat)
+
+📊 **This Week I Spent My Time On** 
+
+```text
+🐱‍💻 Projects: 
+second-brain             134 hrs 47 mins     ████████████████████████░   94.03 % 
+lorem-ipsum              2 hrs 48 mins       ░░░░░░░░░░░░░░░░░░░░░░░░░   01.96 % 
+order-desk               2 hrs 2 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.42 % 
+create-a-scheduled-task-c1 hr 33 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.08 % 
+Unknown Project          1 hr 17 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.90 % 
+```
 
 
 <!--END_SECTION:waka-->
