@@ -14,17 +14,17 @@ Software Engineer / DevOps Engineer with a strong focus on building scalable and
 </br>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-4%2C039%20hrs%208%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-4%2C052%20hrs%205%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
 ```text
 🐱‍💻 Projects: 
-second-brain             123 hrs 58 mins     ███████████████████████░░   93.52 % 
-lorem-ipsum              2 hrs 48 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   02.12 % 
-order-desk               2 hrs 2 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.54 % 
-create-a-scheduled-task-c1 hr 33 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.17 % 
-Unknown Project          1 hr 17 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.97 % 
+second-brain             126 hrs 59 mins     ███████████████████████░░   93.45 % 
+lorem-ipsum              2 hrs 47 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   02.05 % 
+order-desk               2 hrs 4 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.52 % 
+create-a-scheduled-task-c2 hrs 1 min         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.49 % 
+Unknown Project          1 hr 17 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.95 % 
 ```
 
 
