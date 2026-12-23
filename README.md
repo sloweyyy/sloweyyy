@@ -14,17 +14,17 @@ Software Engineer / DevOps Engineer with a strong focus on building scalable and
 </br>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-4%2C138%20hrs%2047%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-4%2C145%20hrs%2047%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
 ```text
 🐱‍💻 Projects: 
-second-brain             131 hrs 39 mins     ████████████████████████░   95.22 % 
-create-a-scheduled-task-c1 hr 54 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.38 % 
-rule-placement-study     1 hr 3 mins         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.77 % 
-order-desk               44 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.54 % 
-resume-tinyfish-role     31 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.38 % 
+second-brain             126 hrs 23 mins     ████████████████████████░   95.06 % 
+create-a-scheduled-task-c1 hr 18 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.98 % 
+rule-placement-study     1 hr 3 mins         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.80 % 
+disaster                 54 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.68 % 
+order-desk               44 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.56 % 
 ```
 
 
