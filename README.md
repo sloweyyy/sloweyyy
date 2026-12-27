@@ -20,11 +20,11 @@ Software Engineer / DevOps Engineer with a strong focus on building scalable and
 
 ```text
 🐱‍💻 Projects: 
-second-brain             57 hrs 2 mins       ███████████████████████░░   93.55 % 
-rule-placement-study     1 hr 3 mins         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.75 % 
-disaster                 44 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.22 % 
-create-a-scheduled-task-c34 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.95 % 
-resume-tinyfish-role     31 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.86 % 
+second-brain             34 hrs 43 mins      ███████████████████████░░   93.91 % 
+rule-placement-study     1 hr 3 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   02.88 % 
+disaster                 44 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.02 % 
+skill-eval-2zorn4tt      11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.51 % 
+skill-eval-n9a77fps      5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.26 % 
 ```
 
 
